@@ -12,7 +12,7 @@ Telecomunicaciones | Desarrollo Web | Ciberseguridad<br>
 [![Discord ](https://img.shields.io/badge/Contact-F3F5F5?style=for-the-badge&logo=Discord)](https://discordapp.com/users/beyondmiauself)
 
 #### Estudiante de Ciberseguridad en:
-[![Study ](https://img.shields.io/badge/Inacap-000000?style=for-the-badge&labelColor=CB3837&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIyIDIgMjAgMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTUuMTMgNS4zMjNsMTMuODM3LjAxOS0uMDA5IDEzLjgzNmgtMy40NjRsLjAxLTEwLjM4MmgtMy40NTZMMTIuMDQgMTkuMTdINS4xMTN6Ii8+PC9zdmc+)]
+[![Study ](https://img.shields.io/badge/Inacap-000000?style=for-the-badge&labelColor=CB3837&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIyIDIgMjAgMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTUuMTMgNS4zMjNsMTMuODM3LjAxOS0uMDA5IDEzLjgzNmgtMy40NjRsLjAxLTEwLjM4MmgtMy40NTZMMTIuMDQgMTkuMTdINS4xMTN6Ii8+PC9zdmc+)
 </div>
 
 <div align="center"><img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="60%"></div>
